@@ -59,6 +59,17 @@ export interface StudioValue {
   icon: string;
 }
 
+export interface TrustedClient {
+  slug: string;
+  name: string;
+  sector: string;
+  summary: string;
+  url: string;
+  logo?: string;
+  monogram: string;
+  featured?: boolean;
+}
+
 // ── Services ──────────────────────────────────────────
 
 export const services: Service[] = [
@@ -510,6 +521,41 @@ export const studioValues: StudioValue[] = [
 
 export const caseStudies: CaseStudy[] = [
   {
+    slug: "shri-ganesh-and-company",
+    title: "Shri Ganesh and Company — Manufacturing Manpower & Staffing Platform",
+    category: "Corporate Web & Multilingual Flagship",
+    tagline: "Multilingual Next.js digital presence for an industrial manpower and official staffing partner serving Glass, UPVC & Aluminium, and Paper manufacturing.",
+    overview:
+      "Designed and built a high-trust corporate web flagship for Shri Ganesh and Company (Ghaziabad, Delhi NCR), connecting manufacturing businesses with verified manpower supply, official staff placement, industry staffing, and project/contract staffing.",
+    challenge:
+      "Industrial manufacturing plants across Glass, UPVC & Aluminium Door, and Paper sectors needed a clear, accessible way to evaluate staffing capabilities, operational reliability, and compliance before initiating workforce onboarding.",
+    solution:
+      "Engineered a fast, mobile-first Next.js platform with localized routing (/en), structured sector showcases, transparent 4-step workforce delivery workflow, operations gallery, and direct enquiry channels.",
+    architectureHighlights: [
+      "Next.js App Router with localized /en routing and optimized image delivery",
+      "Sector-specific capability pages for Glass, UPVC & Aluminium Door, and Paper industries",
+      "Structured 4-step delivery flow (Requirement Discussion, Screening, Deployment, Ongoing Management)",
+      "Operations & partner showcase with responsive mobile-first layouts",
+      "Technical SEO metadata and fast Core Web Vitals for regional industrial search",
+    ],
+    technologies: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Localized Routing",
+      "Technical SEO",
+      "Responsive UX",
+    ],
+    deliverables: [
+      "Production Next.js corporate web platform with localized routing",
+      "Service and industry-sector architecture for manufacturing staffing",
+      "Operations gallery and partner trust showcase",
+      "Mobile-first UI and direct client enquiry integration",
+    ],
+    liveUrl: "https://www.shriganeshandcompany.in/en",
+  },
+  {
     slug: "armaan-ethnic-wear",
     title: "Armaan Ethnic Wear — Luxury Traditional Fashion Platform",
     category: "E-Commerce & Digital Flagship",
@@ -909,4 +955,47 @@ export const technologies = [
   { name: "Adobe Illustrator", category: "Design & Brand" },
   { name: "Headless CMS", category: "CMS" },
   { name: "Technical SEO / JSON-LD", category: "SEO & AEO" },
+];
+
+// ── Trusted Clients ───────────────────────────────────
+
+export const trustedClients: TrustedClient[] = [
+  {
+    slug: "shri-ganesh-and-company",
+    name: "Shri Ganesh and Company",
+    sector: "Manufacturing Staffing & Workforce",
+    summary:
+      "Official manpower and staffing partner for Glass, UPVC & Aluminium, and Paper manufacturing industries.",
+    url: "https://www.shriganeshandcompany.in/en",
+    logo: "/clients/shri-ganesh-and-company.jpg",
+    monogram: "SG",
+    featured: true,
+  },
+  {
+    slug: "armaan-ethnic-wear",
+    name: "Armaan Ethnic Wear",
+    sector: "Luxury Traditional Fashion",
+    summary:
+      "High-performance Next.js digital flagship and WhatsApp commerce platform in Delhi.",
+    url: "https://www.armaanethnic.com/",
+    monogram: "AE",
+  },
+  {
+    slug: "thermal-energy-international",
+    name: "Thermal Energy International",
+    sector: "Heavy Industrial & BTG Spares",
+    summary:
+      "23-category industrial engineering portal with automated RFQ workflows and GEO indexing.",
+    url: "https://thermal-energy-international.vercel.app/",
+    monogram: "TE",
+  },
+  {
+    slug: "kmbch",
+    name: "KMBCH",
+    sector: "Interactive Beverage Brand",
+    summary:
+      "Scroll-synchronized 3D HTML5 Canvas product showcase engineered for 60fps.",
+    url: "https://nilendrapatel1317.github.io/KMBCH-Bottle/",
+    monogram: "KM",
+  },
 ];
