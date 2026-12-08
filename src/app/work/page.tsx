@@ -41,7 +41,7 @@ export default function WorkPage() {
             {caseStudies.map((study, index) => (
               <div
                 key={study.slug}
-                className="group flex flex-col rounded-[var(--radius-2xl)] border border-[var(--color-border)] bg-white p-8 md:p-10 shadow-[var(--shadow-sm)] hover:shadow-[var(--shadow-xl)] transition-all duration-300"
+                className="card group flex flex-col rounded-[var(--radius-2xl)] p-8 md:p-10 shadow-[var(--shadow-sm)] hover:shadow-[var(--shadow-xl)]"
               >
                 <div className="flex items-center justify-between gap-4 mb-4">
                   <span className="text-xs font-semibold uppercase tracking-wider text-[var(--color-primary)] bg-blue-50 px-3 py-1 rounded-full border border-blue-100">

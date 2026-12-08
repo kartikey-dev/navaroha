@@ -131,26 +131,29 @@ export function HeroSection() {
       onMouseMove={handleMouseMove}
       onMouseLeave={handleMouseLeave}
       onClick={handleBackgroundClick}
-      className="relative flex items-center overflow-hidden pt-28 pb-20 lg:pt-32 lg:pb-24"
-      style={{ minHeight: "100vh" }}
+      className="section-dark relative flex items-center overflow-hidden pt-28 pb-20 lg:pt-32 lg:pb-24"
+      style={{
+        minHeight: "100vh",
+        backgroundColor: "var(--color-midnight)",
+      }}
     >
-      {/* Ambient brand gradient */}
+      {/* Ambient brand gradient on dark Midnight */}
       <div
         aria-hidden="true"
         className="absolute inset-0 pointer-events-none"
         style={{
           background:
-            "radial-gradient(ellipse 80% 50% at 50% -10%, rgba(59, 130, 246, 0.11), transparent 60%), radial-gradient(ellipse 60% 40% at 85% 25%, rgba(139, 92, 246, 0.08), transparent 50%), radial-gradient(ellipse 50% 35% at 15% 35%, rgba(6, 182, 212, 0.08), transparent 50%)",
+            "radial-gradient(ellipse 80% 50% at 50% -10%, rgba(59, 130, 246, 0.22), transparent 60%), radial-gradient(ellipse 60% 40% at 85% 25%, rgba(139, 92, 246, 0.16), transparent 55%), radial-gradient(ellipse 50% 35% at 15% 35%, rgba(6, 182, 212, 0.16), transparent 55%)",
         }}
       />
 
-      {/* Subtle architectural grid */}
+      {/* Subtle architectural cyber grid */}
       <div
         aria-hidden="true"
         className="absolute inset-0 pointer-events-none"
         style={{
-          backgroundImage: `linear-gradient(rgba(59, 130, 246, 0.035) 1px, transparent 1px),
-            linear-gradient(90deg, rgba(59, 130, 246, 0.035) 1px, transparent 1px)`,
+          backgroundImage: `linear-gradient(rgba(59, 130, 246, 0.08) 1px, transparent 1px),
+            linear-gradient(90deg, rgba(59, 130, 246, 0.08) 1px, transparent 1px)`,
           backgroundSize: "56px 56px",
           maskImage:
             "radial-gradient(ellipse 75% 65% at 50% 45%, black, transparent)",
@@ -165,7 +168,7 @@ export function HeroSection() {
           aria-hidden="true"
           className="absolute inset-0 pointer-events-none transition-opacity duration-300"
           style={{
-            background: `radial-gradient(380px circle at ${pointer.x}px ${pointer.y}px, rgba(59, 130, 246, 0.09), rgba(139, 92, 246, 0.04) 45%, transparent 75%)`,
+            background: `radial-gradient(400px circle at ${pointer.x}px ${pointer.y}px, rgba(6, 182, 212, 0.14), rgba(59, 130, 246, 0.08) 45%, transparent 75%)`,
           }}
         />
       )}
@@ -180,13 +183,13 @@ export function HeroSection() {
             <RevealOnScroll delay={0}>
               <div className="inline-flex items-center gap-2.5 px-4 py-2 rounded-full border border-[var(--color-border)] bg-[var(--color-surface)]/90 shadow-[var(--shadow-sm)] mb-6">
                 <Image
-                  src="/brand/navaroha-icon.png"
+                  src="/brand/navaroha-icon-dark.png"
                   alt="Navaroha"
                   width={22}
                   height={22}
                   className="w-5 h-5 rounded-md object-contain"
                 />
-                <span className="text-xs font-semibold tracking-wider uppercase text-[var(--color-primary)]">
+                <span className="text-xs font-semibold tracking-wider uppercase text-[var(--color-highlight)]">
                   {siteConfig.positioning}
                 </span>
               </div>
@@ -215,7 +218,10 @@ export function HeroSection() {
                   Start a Project
                   <span aria-hidden="true">→</span>
                 </Link>
-                <Link href="/work" className="btn btn-secondary btn-lg bg-[var(--color-surface)]/80">
+                <Link
+                  href="/work"
+                  className="btn btn-secondary btn-lg bg-[#141929]/80 border-[#334155] text-[#F1F5F9] hover:border-[var(--color-highlight)] hover:text-white"
+                >
                   See Our Work
                 </Link>
               </div>
@@ -297,7 +303,7 @@ export function HeroSection() {
                 </svg>
 
                 {/* Main Interactive Studio Card */}
-                <div className="relative rounded-[var(--radius-2xl)] border border-[var(--color-border)] bg-[var(--color-surface)]/95 shadow-[var(--shadow-xl)] overflow-hidden">
+                <div className="card card-dark p-0 relative rounded-[var(--radius-2xl)] shadow-[var(--shadow-xl)] overflow-hidden">
                   {/* Top Window Chrome + Interactive Pillar Tabs */}
                   <div className="flex flex-wrap items-center justify-between gap-3 px-5 py-3.5 border-b border-[var(--color-border)] bg-[var(--color-background)]/80">
                     <div className="flex items-center gap-1.5" aria-hidden="true">
@@ -561,9 +567,9 @@ export function HeroSection() {
       {/* Bottom fade */}
       <div
         aria-hidden="true"
-        className="absolute bottom-0 left-0 right-0 h-24 pointer-events-none"
+        className="absolute bottom-0 left-0 right-0 h-20 pointer-events-none"
         style={{
-          background: "linear-gradient(transparent, var(--color-background))",
+          background: "linear-gradient(transparent, rgba(11, 15, 26, 0.9))",
         }}
       />
     </section>

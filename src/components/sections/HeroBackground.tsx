@@ -40,9 +40,9 @@ interface HeroBackgroundProps {
 }
 
 const NODE_COLORS = [
-  "rgba(6, 182, 212, 0.75)",   // Cyan
-  "rgba(59, 130, 246, 0.75)",  // Astra Blue
-  "rgba(139, 92, 246, 0.75)",  // Violet
+  "rgba(6, 182, 212, 0.88)",   // Cyan
+  "rgba(59, 130, 246, 0.88)",  // Astra Blue
+  "rgba(139, 92, 246, 0.88)",  // Violet
 ];
 
 /**
@@ -148,7 +148,7 @@ export function HeroBackground({ pointer, pulseTrigger }: HeroBackgroundProps) {
           const dy = nodes[i].y - nodes[j].y;
           const dist = Math.hypot(dx, dy);
           if (dist < maxDist) {
-            const alpha = (1 - dist / maxDist) * 0.22;
+            const alpha = (1 - dist / maxDist) * 0.3;
             ctx.strokeStyle = `rgba(59, 130, 246, ${alpha.toFixed(3)})`;
             ctx.lineWidth = 1;
             ctx.beginPath();
@@ -166,9 +166,9 @@ export function HeroBackground({ pointer, pulseTrigger }: HeroBackgroundProps) {
           const dy = ptr.y - node.y;
           const dist = Math.hypot(dx, dy);
           if (dist < pointerDist) {
-            const alpha = (1 - dist / pointerDist) * 0.45;
-            ctx.strokeStyle = `rgba(139, 92, 246, ${alpha.toFixed(3)})`;
-            ctx.lineWidth = 1.25;
+            const alpha = (1 - dist / pointerDist) * 0.58;
+            ctx.strokeStyle = `rgba(6, 182, 212, ${alpha.toFixed(3)})`;
+            ctx.lineWidth = 1.35;
             ctx.beginPath();
             ctx.moveTo(ptr.x, ptr.y);
             ctx.lineTo(node.x, node.y);

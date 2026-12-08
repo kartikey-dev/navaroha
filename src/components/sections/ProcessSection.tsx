@@ -52,13 +52,9 @@ export function ProcessSection() {
           {processSteps.map((step, index) => (
             <RevealOnScroll key={step.number} delay={index * 80}>
               <div
-                className="hover:border-blue-500/40 hover:-translate-y-0.5 transition-all duration-200"
+                className="card h-full"
                 style={{
-                  position: "relative",
                   padding: "1.75rem 1.5rem",
-                  borderRadius: "var(--radius-xl)",
-                  border: "1px solid #1E293B",
-                  background: "#141929",
                 }}
               >
                 <span

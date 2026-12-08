@@ -328,22 +328,60 @@ h1, h2, h3, h4, h5, h6 {
 
 /* Cards */
 .card {
-  background: var(--color-surface);
+  position: relative;
+  overflow: hidden;
+  background-color: var(--color-surface);
+  background-image:
+    radial-gradient(circle at 100% 0%, rgba(6, 182, 212, 0.07), transparent 45%),
+    radial-gradient(circle at 0% 100%, rgba(139, 92, 246, 0.06), transparent 45%),
+    radial-gradient(rgba(59, 130, 246, 0.11) 1px, transparent 1px),
+    linear-gradient(to right, rgba(59, 130, 246, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(59, 130, 246, 0.03) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 20px 20px, 40px 40px, 40px 40px;
   border: 1px solid var(--color-border);
   border-radius: var(--radius-xl);
   padding: 2rem;
   transition: all var(--duration-base) var(--ease-out);
 }
 
+.card::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 2px;
+  background: var(--gradient-brand);
+  opacity: 0.35;
+  transition: opacity var(--duration-base) var(--ease-out);
+  pointer-events: none;
+}
+
 .card:hover {
-  border-color: var(--color-border-hover);
-  box-shadow: var(--shadow-lg);
+  border-color: rgba(59, 130, 246, 0.35);
+  box-shadow: var(--shadow-lg), 0 0 24px rgba(59, 130, 246, 0.08);
   transform: translateY(-2px);
 }
 
+.card:hover::before {
+  opacity: 0.9;
+}
+
+.section-dark .card,
 .card-dark {
-  background: var(--color-surface);
-  border-color: var(--color-border);
+  background-color: #141929;
+  background-image:
+    radial-gradient(circle at 100% 0%, rgba(6, 182, 212, 0.12), transparent 48%),
+    radial-gradient(circle at 0% 100%, rgba(139, 92, 246, 0.12), transparent 48%),
+    radial-gradient(rgba(59, 130, 246, 0.16) 1px, transparent 1px),
+    linear-gradient(to right, rgba(59, 130, 246, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(59, 130, 246, 0.05) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 20px 20px, 40px 40px, 40px 40px;
+  border-color: #1E293B;
+}
+
+.section-dark .card:hover,
+.card-dark:hover {
+  border-color: rgba(6, 182, 212, 0.45);
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.4), 0 0 24px rgba(59, 130, 246, 0.14);
 }
 
 /* Form elements */
