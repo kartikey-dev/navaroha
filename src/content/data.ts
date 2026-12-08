@@ -70,6 +70,24 @@ export interface TrustedClient {
   featured?: boolean;
 }
 
+export interface GoogleReview {
+  id: string;
+  author: string;
+  authorBadge?: string;
+  rating: number;
+  relativeTime: string;
+  text: string;
+  initials: string;
+}
+
+export interface GoogleReviewsSummary {
+  businessName: string;
+  rating: number;
+  totalReviews: number;
+  profileUrl: string;
+  reviewsModalUrl: string;
+}
+
 // ── Services ──────────────────────────────────────────
 
 export const services: Service[] = [
@@ -997,5 +1015,37 @@ export const trustedClients: TrustedClient[] = [
       "Scroll-synchronized 3D HTML5 Canvas product showcase engineered for 60fps.",
     url: "https://nilendrapatel1317.github.io/KMBCH-Bottle/",
     monogram: "KM",
+  },
+];
+
+// ── Verified Google Reviews ───────────────────────────
+
+export const googleReviewsSummary: GoogleReviewsSummary = {
+  businessName: "Navaroha",
+  rating: 5.0,
+  totalReviews: 2,
+  profileUrl: "https://share.google/8W01pkAobzvbgGVQI",
+  reviewsModalUrl:
+    "https://www.google.com/search?q=navaroha#lrd=0xae39334061f357ef:0x5585b272146cd1c0,1,,,,",
+};
+
+export const googleReviews: GoogleReview[] = [
+  {
+    id: "review-amitabh-premchandra",
+    author: "amitabh premchandra",
+    authorBadge: "1 review · Google",
+    rating: 5,
+    relativeTime: "December 2026",
+    initials: "AP",
+    text: "Got our e-commerce website designed hosted and maintained by the the team. The response was highly professional and efficient.",
+  },
+  {
+    id: "review-ashutosh-tripathi",
+    author: "Ashutosh Tripathi",
+    authorBadge: "Local Guide · 36 reviews · Google",
+    rating: 5,
+    relativeTime: "December 2026",
+    initials: "AT",
+    text: "Absolutely wonderful experience with Navahora! The service was excellent, and the entire experience exceeded my expectations. The team is highly professional, supportive, and dedicated. Their approach, communication, and attention to detail are truly appreciable. Everything was handled smoothly and efficiently, making the overall experience really satisfying. It's rare to find such commitment and quality of service. Highly recommended to everyone looking for a reliable and professional experience. Keep up the great work, Navahora team! 👏",
   },
 ];
